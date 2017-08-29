@@ -5,10 +5,10 @@
 目次
 
 1. 利用者向け情報
-* [Functional_outline](機能概略)
-* [インストール方法](インストール方法)
-* [ディレクトリ構造](ディレクトリ構造)
-* [実行方法](実行方法)
+* [機能概略](Functional_Outline)
+* [インストール](Installation)
+* [ディレクトリ構造](Directory_Structure)
+* [実行方法](Execution)
 * 結果確認
 * エラーメッセージ
 
