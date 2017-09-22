@@ -4,9 +4,9 @@
     $ bsim -p dff.prj
     $ bsim -t tb/dff_top.sv
     $ bsim -p dff.prj -t tb/dff_top.sv
-    $ bsim -p dff.prj -t tb/dff_top testcase/bed_testcase/tc001
-    $ bsim -t tb/dff_top.sv testcase/bed_testcase/tc001
-    $ bsim testcase/bed_testcase/tc001
+    $ bsim -p dff.prj -t tb/dff_top test/bed_test/tc001
+    $ bsim -t tb/dff_top.sv test/bed_test/tc001
+    $ bsim test/bed_test/tc001
 
 * １行目は、論理記述のみのコンパイル処理
 * ２行目は、１行目が実行された前提で、最上位階層のテストベンチのコンパイル処理
@@ -20,5 +20,5 @@
 オプションとしては、”-h”(コマンドヘルプ)、”-w”(波形出力指示)、"-d"(マクロ定義)があります。
 
     $ bsim -h
-    $ bsim -w -p dff.prj -t tb/dff_top.sv testcase/bed_testcase/tc001
-    $ bsim -d DEBUG -p dff.prj -t tb/dff_top.sv testcase/bed_testcase/tc001
+    $ bsim -w -p dff.prj -t tb/dff_top.sv test/bed_test/tc001
+    $ bsim -d DEBUG -p dff.prj -t tb/dff_top.sv test/bed_test/tc001
